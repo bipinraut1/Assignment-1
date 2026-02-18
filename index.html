@@ -3,62 +3,134 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Assignment</title>
+    <title>Mumbai Bakery - Fresh & Delicious</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
 </head>
 <body>
-    <h1>Hello World!</h1>
-    <h4>Few Facts about the world we live in </h4>
-    <img src="Earth.jpg" height="400"width="400">
 
-    <p>Earth is the third planed from the Sun and is the largest of the terrestrial plents.The Earth is the only planed in our soloar system not to be named after a Greek or Roman deity.The Earth was formed approximately 4.45 bilion years ago and is the only known planet to support life.</p>
-    <hr>
-    <p> <strong>About the earth</strong> </p>
-    <ul>
-        <li>Mass: 5,972,190,000,000,000 bilion kg </li>
-        <li>Equatorial Diameter: 12,756km</li>
-        <li>Notable Moons :<a href="https://www.nasa.gov/">Moon</a></li>
-    </ul>
-    <hr>
-    <iframe width="560" height="315" src="https://www.youtube.com/embed/jOb2DQWvDvc?si=w3KkGgaawrX6aS_c" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-    <hr>
+    <!-- Header Section -->
+    <header>
+        <div class="container">
+            <h1 class="logo">Mumbai Bakery</h1>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#menu">Menu</a></li>
+                    <li><a href="#gallery">Gallery</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+                <div class="burger">
+                    <div class="line1"></div>
+                    <div class="line2"></div>
+                    <div class="line3"></div>
+                </div>
+            </nav>
+        </div>
+    </header>
 
-    <p><strong>Top 3 facts about earth </strong></p>
-    <ol>
-        <li>The earth's rotation is gradually solwing</li>
-        <li>Earth is at center of univers</li>
-        <li>Earth has powerful magnitude feild </li>
-</ol>
-<hr>
-<table>
-    <thead>
-        <tr>
-            <th>Name</th>
-            <th>Avg Temp</th>
-            
-        </tr>
-    </thead>
-    <tbody>
-        <tr>
-            <td>Mars</td>
-            <td>-46 Degree</td>
-            <tr>
-                <td>Venus</td>
-              <td>462 Degree</td>
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h2>Welcome to Mumbai Bakery</h2>
+            <p>Freshly baked goodness, made with love in the heart of Mumbai.</p>
+            <a href="#menu" class="btn">Explore Menu</a>
+        </div>
+    </section>
 
-            </tr>
-            
-        </tr>
-    </tbody>
-    
-    </table>
-    <hr>
-    <form action="https://www.space.com/">
-        <p> Want to Know More?</p>
-        <input type="submit">
-    </form>
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2>About Us</h2>
+            <p>Located in the bustling streets of Mumbai, we bring you the finest cakes, pastries, and savory treats. Our recipes have been passed down for generations, ensuring every bite is a taste of tradition and quality.</p>
+        </div>
+    </section>
 
+    <!-- Menu Section -->
+    <section id="menu" class="menu">
+        <div class="container">
+            <h2>Our Menu</h2>
+            <div class="menu-grid">
+                <div class="menu-item">
+                    <h3>Chocolate Truffle Cake</h3>
+                    <p>Rich, dark chocolate ganache layered between soft sponge cake.</p>
+                    <span class="price">₹500</span>
+                </div>
+                <div class="menu-item">
+                    <h3>Red Velvet Cupcake</h3>
+                    <p>Classic red velvet with cream cheese frosting.</p>
+                    <span class="price">₹80</span>
+                </div>
+                <div class="menu-item">
+                    <h3>Butter Croissant</h3>
+                    <p>Flaky, buttery, and perfectly golden.</p>
+                    <span class="price">₹120</span>
+                </div>
+                <div class="menu-item">
+                    <h3>Chicken Puff</h3>
+                    <p>Spicy chicken filling in a crispy puff pastry.</p>
+                    <span class="price">₹60</span>
+                </div>
+                <div class="menu-item">
+                    <h3>Blueberry Cheesecake</h3>
+                    <p>Creamy cheesecake topped with fresh blueberry compote.</p>
+                    <span class="price">₹250</span>
+                </div>
+                <div class="menu-item">
+                    <h3>Sourdough Bread</h3>
+                    <p>Artisanal sourdough bread, fermented for 24 hours.</p>
+                    <span class="price">₹150</span>
+                </div>
+            </div>
+        </div>
+    </section>
 
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery">
+        <div class="container">
+            <h2>Gallery</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item placeholder">Image 1</div>
+                <div class="gallery-item placeholder">Image 2</div>
+                <div class="gallery-item placeholder">Image 3</div>
+                <div class="gallery-item placeholder">Image 4</div>
+                <div class="gallery-item placeholder">Image 5</div>
+                <div class="gallery-item placeholder">Image 6</div>
+            </div>
+        </div>
+    </section>
 
+    <!-- WhatsApp Order Button -->
+    <a href="https://wa.me/919999999999?text=Hello!%20I%20would%20like%20to%20place%20an%20order." class="whatsapp-btn" target="_blank">
+        <i class="fab fa-whatsapp"></i> Order on WhatsApp
+    </a>
 
+    <!-- Footer Section -->
+    <footer id="contact">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Contact Us</h3>
+                    <p>123, Baker Street, Mumbai, Maharashtra 400001</p>
+                    <p>Phone: +91 99999 99999</p>
+                    <p>Email: info@mumbaibakery.com</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Follow Us</h3>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 Mumbai Bakery. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
 </body>
 </html>
